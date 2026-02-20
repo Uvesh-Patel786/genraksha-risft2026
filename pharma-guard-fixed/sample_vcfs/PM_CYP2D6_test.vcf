@@ -1,0 +1,11 @@
+##fileformat=VCFv4.2
+##fileDate=20260219
+##source=PharmaGuard_TestData
+##reference=GRCh38
+##INFO=<ID=GENE,Number=1,Type=String,Description="Gene symbol">
+##INFO=<ID=STAR,Number=1,Type=String,Description="Star allele designation">
+##INFO=<ID=RS,Number=1,Type=String,Description="dbSNP rsID">
+##SAMPLE=<ID=TEST_PATIENT_001,Description="Poor Metabolizer Test Case">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+22	42522613	rs3892097	C	T	99	PASS	GENE=CYP2D6;STAR=*4;RS=rs3892097
+22	42524945	rs1065852	G	A	99	PASS	GENE=CYP2D6;STAR=*4;RS=rs1065852
